@@ -1,0 +1,28 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Pools — Cardano DEX</title><link rel="stylesheet" href="style.css"></head><body>
+<nav>
+  <div class="title">Cardano DEX</div>
+  <a href="index.html">Swap</a>
+  <a href="liquidity.html">Liquidity</a>
+  <a href="pools.html" class="active">Pools</a>
+  <a href="history.html">History</a>
+  <div class="nav-right">
+    <button id="themeToggle3" class="btn">Toggle Theme</button>
+    <button id="connectBtn3" class="btn primary">Connect Wallet</button>
+  </div>
+</nav>
+<div class="layout single">
+  <main class="content-wide">
+    <div class="card">
+      <h2>All Pools</h2>
+      <div id="poolsTable"></div>
+    </div>
+    <div class="card">
+      <h3>Create Pool (mock)</h3>
+      <div class="form-row"><input id="newPoolA" placeholder="Token A (symbol)"><input id="newPoolB" placeholder="Token B (symbol)"></div>
+      <div class="form-row"><input id="newAamt" placeholder="Amount A"><input id="newBamt" placeholder="Amount B"></div>
+      <div class="form-row"><button id="createPoolBtn" class="btn primary">Create Pool</button></div>
+    </div>
+  </main>
+</div>
+<script src="app.js"></script>
+</body></html>

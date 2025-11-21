@@ -1,0 +1,61 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>Liquidity — Cardano DEX</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <nav>
+            <div class="title">Cardano DEX</div>
+            <a href="index.html">Swap</a>
+            <a href="liquidity.html" class="active">Liquidity</a>
+            <a href="pools.html">Pools</a>
+            <a href="history.html">History</a>
+            <div class="nav-right">
+                <button id="themeToggle2" class="btn">Toggle Theme</button>
+                <button id="connectBtn2" class="btn primary">
+                    Connect Wallet
+                </button>
+            </div>
+        </nav>
+        <div class="layout single">
+            <main class="content-wide">
+                <div class="card">
+                    <h2>Add / Remove Liquidity</h2>
+                    <div class="form-row">
+                        <label>Token A</label
+                        ><select id="liqA"></select
+                        ><input id="liqAamount" placeholder="Amount A" />
+                    </div>
+                    <div class="form-row">
+                        <label>Token B</label
+                        ><select id="liqB"></select
+                        ><input id="liqBamount" placeholder="Amount B" />
+                    </div>
+                    <div class="form-row">
+                        <button id="addLiqBtn" class="btn primary">
+                            Add Liquidity</button
+                        ><button id="removeLiqBtn" class="btn">
+                            Remove 10%
+                        </button>
+                    </div>
+                    <div class="muted">
+                        This is a mock UI. Integration points for Plutus
+                        endpoints are in <code>backend_stub.md</code>.
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>Pool Analytics</h3>
+                    <div id="analytics" class="analytics-grid"></div>
+                </div>
+            </main>
+        </div>
+        <!--<script src="app.js"></script>-->
+        <script src="liquidity.js" type="module"></script>
+        <!--<script src="./functions/mint/mintTokens.js" type="module"></script>-->
+        <!--<script src="./functions/createFirstUtxo.js" type="module"></script>-->
+    </body>
+</html>
