@@ -109,9 +109,6 @@ export async function addLiquidity(
     )
     .attachMintingPolicy(mintingPolicy)
     .attachSpendingValidator(validator)
-    // .payToAddress(userAddress, {
-    //   [LPASSET_ID]: lpToMint,
-    // })
     .addSignerKey(paymentCredential.hash)
 
     .complete();

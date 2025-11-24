@@ -64,13 +64,5 @@ export const POLICY_ID =
   "5b8b3dc9b01fa3572c17d06bae693f7ca101933e646f6aa77a69fc24";
 export const WIMSTOKENName = "WIMSTOKEN";
 export const LPTOKENName = "LPTOKEN";
-export const WIMSASSET_ID = assetA;
-export const LPASSET_ID = assetB;
-// Policy ID: ea055095c321927041cc6baa0076efeef9f3b60a21b1998b9da79c67
-// ✅ Tokens minted!
-// Tx hash: 778c0ac50f8d71174c573e5adfb4fecdb9c74e93212e1bb5b6c05db52637531a
-// Policy ID: ea055095c321927041cc6baa0076efeef9f3b60a21b1998b9da79c67
-// Assets: {
-//   WIMSTOKEN: 'ea055095c321927041cc6baa0076efeef9f3b60a21b1998b9da79c6757494d53544f4b454e',
-//   LPTOKEN: 'ea055095c321927041cc6baa0076efeef9f3b60a21b1998b9da79c674c50544f4b454e'
-// }
+export const WIMSASSET_ID = POLICY_ID + fromText(WIMSTOKENName);
+export const LPASSET_ID = POLICY_ID + fromText(LPTOKENName);
